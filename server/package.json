@@ -1,0 +1,20 @@
+{
+  "name": "clearline-zombies-online-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Authoritative WebSocket server for CLEARLINE Zombies Online",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node smoke-test.js",
+    "check": "node --check server.js && node --check game-core.js",
+    "validate": "node validation.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "ws": "^8.18.3"
+  }
+}
