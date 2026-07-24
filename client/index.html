@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090d0c">
+  <title>CLEARLINE: Zombies Online</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="app">
+    <canvas id="game" aria-label="CLEARLINE Zombies Online game canvas"></canvas>
+
+    <section id="menu" class="screen active" aria-label="Main menu">
+      <div class="menu-shell">
+        <p class="eyebrow">CLEARLINE NETWORK</p>
+        <h1>ZOMBIES<br><span>ONLINE</span></h1>
+        <p class="subtitle">1–4 player overhead survival. No companion AI. One shared wave.</p>
+
+        <label class="field">
+          <span>Operator name</span>
+          <input id="nameInput" maxlength="16" autocomplete="nickname" value="OPERATOR">
+        </label>
+
+        <div class="primary-actions">
+          <button id="publicBtn" type="button">PUBLIC MATCH</button>
+          <button id="privateBtn" type="button" class="secondary">CREATE PRIVATE ROOM</button>
+        </div>
+
+        <div class="join-row">
+          <label class="field compact">
+            <span>Room code</span>
+            <input id="codeInput" maxlength="5" autocomplete="off" placeholder="ABCDE">
+          </label>
+          <button id="joinBtn" type="button" class="secondary">JOIN</button>
+        </div>
+
+        <p id="status" class="status" aria-live="polite">Connecting to server…</p>
+        <div class="controls-note">
+          <span>WASD move</span><span>Mouse aim</span><span>Click fire</span><span>E interact/revive</span>
+          <span>R reload</span><span>G tactical</span><span>V lethal</span><span>1–2 switch</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="lobby" class="screen" aria-label="Room lobby">
+      <div class="lobby-shell">
+        <p class="eyebrow">ROOM READY</p>
+        <h2 id="roomTitle">ROOM -----</h2>
+        <p>Share the room code. The match starts as soon as the first player enters the map.</p>
+        <div id="lobbyPlayers" class="lobby-players"></div>
+        <button id="deployBtn" type="button">DEPLOY</button>
+        <button id="leaveBtn" type="button" class="secondary">LEAVE ROOM</button>
+      </div>
+    </section>
+
+    <section id="arsenal" class="overlay-panel" aria-label="Arsenal station">
+      <header>
+        <div><p class="eyebrow">SALVAGE FABRICATION</p><h2>ARSENAL</h2></div>
+        <button id="closeArsenal" type="button" class="icon-button" aria-label="Close arsenal">×</button>
+      </header>
+      <div class="arsenal-grid">
+        <section>
+          <h3>TACTICAL</h3>
+          <div id="tacticalList" class="shop-list"></div>
+        </section>
+        <section>
+          <h3>LETHAL</h3>
+          <div id="lethalList" class="shop-list"></div>
+        </section>
+        <section class="rarity-panel">
+          <h3>WEAPON RARITY</h3>
+          <div id="rarityInfo"></div>
+          <button id="rarityBtn" type="button">UPGRADE CURRENT WEAPON</button>
+        </section>
+      </div>
+    </section>
+
+    <div id="toast" aria-live="polite"></div>
+  </main>
+  <script src="config.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
