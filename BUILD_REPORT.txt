@@ -1,0 +1,27 @@
+CLEARLINE: Zombies Online — Alpha 0.1
+
+Created as a separate multiplayer-only Zombies game.
+
+Core structure
+- Netlify static client in client/
+- Render Node WebSocket service in server/
+- GitHub-ready monorepo configuration
+- Public matchmaking and private room codes
+- 1–4 human players; no AI companion
+- Server-authoritative rooms, waves, movement, hits, points, salvage, revives, inventory, perks and equipment
+- Offscreen-only enemy entrances
+- Shared flow-field navigation and stuck recovery
+- Clean single-map layout with validated routes and machine placement
+
+Validation
+- JavaScript syntax checks passed
+- Core smoke test passed
+- 40 gate-to-target navigation checks passed
+- 1,800-tick two-player simulation passed
+- HTML ID and file checks passed
+
+Not completed in this environment
+- npm dependency installation
+- Live multi-browser network playtest
+- GitHub repository creation
+- Render or Netlify deployment

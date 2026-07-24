@@ -1,0 +1,40 @@
+{
+  "project": "CLEARLINE Zombies Online Alpha 0.1",
+  "syntax": {
+    "server": true,
+    "client": true,
+    "configScript": true
+  },
+  "smokeTest": {
+    "ok": true,
+    "wave": 0,
+    "players": 2,
+    "navCells": 1120
+  },
+  "navigationAndRuntime": {
+    "ok": true,
+    "routeTests": 40,
+    "players": 2,
+    "wave": 1,
+    "zombies": 11,
+    "snapshotBytes": 2153
+  },
+  "html": {
+    "ids": 21,
+    "duplicateIds": 0,
+    "requiredIdsPresent": true
+  },
+  "files": {
+    "count": 14,
+    "emptyFiles": 0
+  },
+  "deployment": {
+    "renderYaml": true,
+    "netlifyToml": true,
+    "githubReady": true
+  },
+  "limitations": [
+    "Dependencies were not installed in this environment, so the live WebSocket server was not launched here.",
+    "No Render, Netlify, or GitHub deployment was performed."
+  ]
+}

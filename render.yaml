@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: clearline-zombies-server
+    runtime: node
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: ALLOWED_ORIGIN
+        sync: false
+      - key: SERVE_CLIENT
+        value: "false"
